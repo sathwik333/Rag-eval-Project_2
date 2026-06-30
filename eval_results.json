@@ -1,0 +1,14 @@
+{
+  "baseline": {
+    "faithfulness": 0.7317,
+    "answer_relevancy": 0.7285,
+    "context_precision": 0.6858,
+    "context_recall": 0.8
+  },
+  "reranked": {
+    "faithfulness": 0.6983,
+    "answer_relevancy": 0.6455,
+    "context_precision": 0.6917,
+    "context_recall": 0.8
+  }
+}

@@ -1,0 +1,14 @@
+langchain
+langchain-community==0.2.16
+langchain-openai
+chromadb
+fastapi
+uvicorn
+pydantic
+python-dotenv
+ragas==0.1.21
+datasets
+pandas
+langchain-chroma
+tqdm
+openai
